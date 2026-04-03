@@ -1,0 +1,133 @@
+getfenv()
+local Players = game:GetService("Players")
+local TeleportService = game:GetService("TeleportService")
+local HttpService = game:GetService("HttpService")
+local Workspace = game:GetService("Workspace")
+getgenv()
+getgenv().AutoJoinerRunning = true
+local ScreenGui = Instance.new("ScreenGui")
+ScreenGui.Name = "PremiumAutoJoiner"
+ScreenGui.ResetOnSpawn = false
+ScreenGui.Parent = {
+    Name = "PlayerGui",
+    ClassName = "PlayerGui"
+}
+local Frame = Instance.new("Frame")
+Frame.Size = UDim2.new(0, 260, 0, 170)
+Frame.Position = UDim2.new(0.5, -130, 0.5, -85)
+Frame.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Frame.BorderSizePixel = 0
+Frame.Active = true
+Frame.Draggable = true
+Frame.Parent = ScreenGui
+local TextLabel = Instance.new("TextLabel")
+TextLabel.Size = UDim2.new(1, -30, 0, 40)
+TextLabel.BackgroundTransparency = 1
+TextLabel.Text = "Auto Joiner"
+TextLabel.Font = Enum.Font.Arcade
+TextLabel.TextSize = 20
+TextLabel.TextColor3 = Color3.fromRGB(0, 255, 255)
+TextLabel.TextXAlignment = Enum.TextXAlignment.Left
+TextLabel.Position = UDim2.new(0, 10, 0, 0)
+TextLabel.Parent = Frame
+local TextButton = Instance.new("TextButton")
+TextButton.Size = UDim2.new(0, 30, 0, 30)
+TextButton.Position = UDim2.new(1, -35, 0, 5)
+TextButton.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+TextButton.Text = "X"
+TextButton.Font = Enum.Font.Arcade
+TextButton.TextColor3 = Color3.fromRGB(255, 0, 0)
+TextButton.TextSize = 20
+TextButton.Parent = Frame
+local TextLabel1 = Instance.new("TextLabel")
+TextLabel1.Size = UDim2.new(1, 0, 0, 40)
+TextLabel1.Position = UDim2.new(0, 0, 0, 45)
+TextLabel1.BackgroundTransparency = 1
+TextLabel1.Text = "Started Auto Joiner!"
+TextLabel1.Font = Enum.Font.Arcade
+TextLabel1.TextSize = 18
+TextLabel1.TextColor3 = Color3.fromRGB(255, 0, 0)
+TextLabel1.Parent = Frame
+local TextButton2 = Instance.new("TextButton")
+TextButton2.Size = UDim2.new(0, 150, 0, 30)
+TextButton2.Position = UDim2.new(0.5, -75, 0, 95)
+TextButton2.BackgroundColor3 = Color3.fromRGB(30, 30, 30)
+TextButton2.Text = "Stop Auto Joiner"
+TextButton2.Font = Enum.Font.Arcade
+TextButton2.TextColor3 = Color3.fromRGB(255, 255, 0)
+TextButton2.TextSize = 18
+TextButton2.Parent = Frame
+local TextLabel3 = Instance.new("TextLabel")
+TextLabel3.Size = UDim2.new(1, 0, 0, 20)
+TextLabel3.Position = UDim2.new(0, 0, 1, -25)
+TextLabel3.BackgroundTransparency = 1
+TextLabel3.Text = "https://discord.gg/ydZKYCN4w"
+TextLabel3.Font = Enum.Font.Arcade
+TextLabel3.TextSize = 14
+TextLabel3.TextColor3 = Color3.fromRGB(0, 255, 255)
+TextLabel3.TextTransparency = 0.1
+TextLabel3.Parent = Frame
+local conn = TextButton.MouseButton1Click:Connect(function()
+    Frame:Destroy()
+end)
+local conn4 = TextButton2.MouseButton1Click:Connect(function()
+    getgenv()
+    getgenv().AutoJoinerRunning = false
+    TextLabel1.Text = "Auto Joiner Stopped"
+    TextLabel1.TextColor3 = Color3.fromRGB(255, 0, 0)
+    TextButton2.TextColor3 = Color3.fromRGB(255, 0, 0)
+    TextButton2.Text = "Stopped"
+end)
+getgenv()
+getgenv().TargetPetNames = {
+    "To to to Sahur",
+    "Tictac Sahur",
+    "Tang Tang Keletang",
+    "Tacorita Bicicleta",
+    "Secret Lucky Block",
+    "Pot Hotspot",
+    "Noo my examine",
+    "Mariachi Corazoni",
+    "Los Mobilis",
+    "Los Jobcitos",
+    "Los Hotspotsitos",
+    "Los Chicleteiras",
+    "Las Sis",
+    "La Spooky Grande",
+    "Eviledon",
+    "Chicleteirina Bicicleteirina",
+    "Chicleteira Bicicleteira",
+    "Burguro And Fryuro",
+    "Los Combinasionas",
+    "Los Primos",
+    "Celularcini Viciosini",
+    "Los Noo My Hotspotsitos",
+    "67 Brainrot",
+    "Quesadilla Crocodila",
+    "Los Bros",
+    "Nooo My Hotspot",
+    "Graipuss Medussi",
+    "Ketchuru and Musturu",
+    "La Supreme Combinasion",
+    "Ketupat Kepat",
+    "Esok Sekolah",
+    "Tralaledon",
+    "Dragon Cannelloni",
+    "Spaghetti Tualetti",
+    "Nuclearo Dinossauro",
+    "La Grande Combinasion",
+    "Garama and Madundung",
+    "Money Money Puggy",
+    "Los 67",
+    "La Extinct Grande",
+    "Los Tacoritas",
+    "La Secret Combinasion",
+    "Strawberry Elephant",
+    "Chillin Chili"
+}
+task.defer(function()
+    TextLabel1.Text = "Started Auto Joiner!"
+    task.wait(5)
+    getgenv()
+end)
+
